@@ -88,7 +88,7 @@ typedef NS_ENUM(NSUInteger, FLEXCollectionType) {
     }
 
     [NSException raise:NSInvalidArgumentException
-                format:FLEXZ(@"Given collection does not properly conform to FLEXCollection")];
+                format:@"%@", FLEXZ(@"Given collection does not properly conform to FLEXCollection")];
     return FLEXUnsupportedCollection;
 }
 

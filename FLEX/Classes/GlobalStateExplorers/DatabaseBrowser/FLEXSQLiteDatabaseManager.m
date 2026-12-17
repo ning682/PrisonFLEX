@@ -82,7 +82,7 @@ kQuery(ROWIDS, @"SELECT rowid FROM \"%@\" ORDER BY rowid ASC");
                 triedFinalizingOpenStatements = YES;
                 sqlite3_stmt *pStmt;
                 while ((pStmt = sqlite3_next_stmt(_db, nil)) !=0) {
-                    NSLog(FLEXZ(@"Closing leaked statement"));
+                    NSLog(@"%@", FLEXZ(@"Closing leaked statement"));
                     sqlite3_finalize(pStmt);
                     retry = YES;
                 }
