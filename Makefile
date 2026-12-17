@@ -5,7 +5,7 @@ FINALPACKAGE = 1
 include $(THEOS)/makefiles/common.mk
 TWEAK_NAME = PrisonFLEX
 PrisonFLEX_FILES = PrisonFLEXLoader.xm $(shell find FLEX/Classes -type f \( -name '*.m' -o -name '*.mm' -o -name '*.c' \) ! -path '*/Headers/*')
-PrisonFLEX_CFLAGS = $(foreach dir,$(shell find FLEX/Classes -type d ! -path "*/Headers"),-I$(dir)) -fobjc-arc -Wno-deprecated-declarations -Wno-unsupported-availability-guard -Wno-gnu-folding-constant
+PrisonFLEX_CFLAGS = $(foreach dir,$(shell find FLEX/Classes -type d ! -path "*/Headers"),-I$(dir)) -fobjc-arc -Wno-deprecated-declarations -Wno-unsupported-availability-guard -Wno-gnu-folding-constant -Wno-unused-but-set-variable
 PrisonFLEX_FRAMEWORKS = UIKit Foundation CoreGraphics QuartzCore ImageIO AVFoundation Security SceneKit UserNotifications WebKit
 PrisonFLEX_LDFLAGS = -lz -lsqlite3
 include $(THEOS_MAKE_PATH)/tweak.mk
