@@ -211,7 +211,7 @@
         view.hidden = hidden;
     } @catch (NSException *exception) {
         NSString *hidingOrUnhiding = hidden ? @"hiding" : @"unhiding";
-        NSLog(FLEXZ(@"Exception raised when %@ view %@: %@").UTF8String, hidingOrUnhiding, view, exception);
+        NSLog(@"%@", [NSString stringWithFormat:FLEXZ(@"Exception raised when %@ view %@: %@"), hidingOrUnhiding, view, exception]);
     }
 }
 
