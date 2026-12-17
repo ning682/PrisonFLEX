@@ -181,7 +181,7 @@
         [self.navigationController pushViewController:details animated:YES];
     } else {
         [NSException raise:NSInternalInconsistencyException
-                    format:FLEXZ(@"Row is selectable but has no action or view controller")];
+                    format:@"%@", FLEXZ(@"Row is selectable but has no action or view controller")];
     }
 }
 
