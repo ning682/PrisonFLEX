@@ -65,8 +65,8 @@
         _name          = @(property_getName(property) ?: "(nil)");
         _cls           = cls;
         
-        if (!_attributes) [NSException raise:NSInternalInconsistencyException format:FLEXZ(@"Error retrieving property attributes")];
-        if (!_name) [NSException raise:NSInternalInconsistencyException format:FLEXZ(@"Error retrieving property name")];
+        if (!_attributes) [NSException raise:NSInternalInconsistencyException format:@"%@", FLEXZ(@"Error retrieving property attributes")];
+        if (!_name) [NSException raise:NSInternalInconsistencyException format:@"%@", FLEXZ(@"Error retrieving property name")];
         
         [self examine];
     }
